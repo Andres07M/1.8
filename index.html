@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noches mágicas ✨</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="bgLayer">
+    <div class="galaxy"></div>
+    <div class="nebula"></div>
+    <div class="starsDeep"></div>
+    <div class="starsNear"></div>
+    <div class="planets"></div>
+    <div class="moonGlow"></div>
+    <div class="twinkle"></div>
+    <div class="shooting"></div>
+    <div id="comets" class="comets"></div>
+    <div class="lights"></div>
+    <div class="mist"></div>
+  </div>
+
+  <div id="particles" class="particles" aria-hidden="true"></div>
+  <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+  <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <h1>Noches mágicas</h1>
+      <p class="sub">Del 28 de enero al 15 de febrero</p>
+    </header>
+
+    <section class="board">
+      <div class="grid" id="grid"></div>
+      <p class="hint">Toca una fecha, escribe la contraseña y se abrirá el mensaje ✨</p>
+    </section>
+  </main>
+
+  <!-- Password Modal -->
+  <div class="overlay" id="pwOverlay" aria-hidden="true">
+    <div class="card pop" role="dialog" aria-modal="true">
+      <div class="cardTop">
+        <div>
+          <div class="cardTitle" id="pwTitle">Contraseña</div>
+          <div class="cardSub" id="pwSub">Escribe la clave para abrir este día</div>
+        </div>
+        <button class="xbtn" id="pwClose" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="pwRow">
+        <input class="pwInput" id="pwInput" type="password" placeholder="Contraseña..." autocomplete="off" />
+        <button class="btn gold" id="pwOk">Abrir ✨</button>
+      </div>
+      <div class="pwErr" id="pwErr" aria-live="polite"></div>
+      <div class="pwTip">Tip: las claves son palabras como <span>luna</span>, <span>estrella</span>, <span>galaxia</span>…</div>
+    </div>
+  </div>
+
+  <!-- Message Modal -->
+  <div class="overlay" id="msgOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="mHead">
+        <div>
+          <div class="mDate" id="mDate">Fecha</div>
+          <div class="mTag">Para ti 💛</div>
+        </div>
+        <div class="mActions">
+          <button class="btn ghost" id="copyBtn">Copiar</button>
+          <button class="btn" id="closeBtn">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="mBody" id="mBody"></div>
+
+      <div class="player">
+        <button class="pBtn" id="playBtn" aria-label="Reproducir o pausar">▶</button>
+        <div class="pMeta">
+          <div class="pTitle" id="songTitle">Canción del día</div>
+          <div class="pBar">
+            <div class="pFill" id="pFill"></div>
+          </div>
+          <div class="pTime"><span id="tNow">0:00</span> <span class="sep">/</span> <span id="tEnd">0:00</span></div>
+        </div>
+        <button class="pBtn ghost" id="muteBtn" aria-label="Silenciar">🔈</button>
+      </div>
+      <div class="pNote">Cuando me pases los MP3, los pongo aquí automáticamente: <code>assets/audio/day1.mp3</code> ...</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copiado ✨</div>
+  <audio id="playerAudio" preload="none"></audio>
+
+  <script src="assets/js/app.js"></script>
+  <canvas id="fxCanvas" class="fxCanvas" aria-hidden="true"></canvas>
+</body>
+</html>

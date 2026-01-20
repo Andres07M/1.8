@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="220" viewBox="0 0 1920 220">
+<defs>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+<path d="M0,80 C320,10 640,140 960,70 C1280,0 1600,140 1920,80" fill="none" stroke="#2b1b06" stroke-width="6" opacity="0.6"/>
+<g filter="url(#glow)">
+  <circle cx="80" cy="89" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="80" cy="89" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="240" cy="105" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="240" cy="105" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="400" cy="109" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="400" cy="109" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="560" cy="101" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="560" cy="101" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="720" cy="84" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="720" cy="84" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="880" cy="64" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="880" cy="64" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1040" cy="52" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1040" cy="52" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1200" cy="51" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1200" cy="51" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1360" cy="62" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1360" cy="62" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1520" cy="81" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1520" cy="81" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1680" cy="99" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1680" cy="99" r="10" fill="#ffd88a" opacity="0.9"/><circle cx="1840" cy="109" r="22" fill="#ffd88a" opacity="0.22"/><circle cx="1840" cy="109" r="10" fill="#ffd88a" opacity="0.9"/>
+</g>
+</svg>
